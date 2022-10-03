@@ -1,1 +1,28 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas nec lacus aliquet, porttitor diam a, vestibulum orci. Sed elementum, arcu non faucibus tincidunt, dui dolor efficitur sem, sed dictum est justo eu lacus. Pellentesque egestas tellus nisl. Praesent ut lorem odio. Sed at tincidunt erat. Nam lobortis lectus vitae neque laoreet condimentum.
+### Requirements & Versions
+
+| Project Version | Laravel Version | Minimum PHP Version |
+|-----------------|-----------------|---------------------|
+| 1.x.x           | 9.x             | 8.1.0               |
+| 2.x.x           | 10.x            | 8.1.0               |
+
+### Setup
+
+This project setup is like any other Laravel Project.
+
+First, update the composer with the following Composer command:
+
+```
+composer update
+```
+
+Then, generate the project's key with the following Artisan command:
+```
+php artisan key:generate
+```
+
+### Generate JWT Secret
+
+To successfully use `jwts` in the project first its necessary create a jwt secret with the following Artisan command:
+```
+php artisan jwt:secret
+```
